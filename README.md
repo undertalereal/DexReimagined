@@ -57,7 +57,7 @@ Search `getgc` results by function name, constant, upvalue, or table key/value. 
 
 
 ### Script Viewer
-- Search bar (`Ctrl+F`) with case-sensitive, whole-word and regex toggles, and match navigation.
+- Search bar (`Ctrl+F`) with case-sensitive, whole-word and and some regex toggles, and match navigation.
 - **Save** writes edits back to the script's `Source` (does not affect running code).
 - <img width="765" height="599" alt="image" src="https://github.com/user-attachments/assets/74f88b4b-f534-4b0d-827b-7b45d2a2bed6" />
 
