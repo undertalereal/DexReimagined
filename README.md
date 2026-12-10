@@ -15,7 +15,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/undertalereal/Dex-Rei
 
 ## Features in 1.2
 
-### Favorites
+### Favorites (OLD)
 - Right-click any instance in the Explorer and choose **Add to Favorites** / **Remove from Favorites**.
 - The **Favorites** window lists saved instance paths. Click `→` to jump to the instance in the Explorer, or `X` to remove it.
 - Favorites are saved to `DexPlusPlusSettings.json` and saves between sessions. Missing instances are shown as `(missing)`.
